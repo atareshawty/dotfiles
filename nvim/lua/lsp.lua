@@ -107,6 +107,7 @@ vim.api.nvim_create_autocmd("BufWritePre", {
 
 -- Autoformat Python files on save using Ruff LSP
 vim.api.nvim_create_autocmd("BufWritePre", {
+  group = vim.api.nvim_create_augroup("PythonAutoFormat", { clear = true }),
     pattern = "*.py",
     callback = function()
         -- Apply all auto-fixable diagnostics
@@ -123,6 +124,7 @@ vim.api.nvim_create_autocmd("BufWritePre", {
 
 -- Autoformat Terraform files on save using Terraform LSP
 vim.api.nvim_create_autocmd("BufWritePre", {
+  group = vim.api.nvim_create_augroup("TerraformAutoFormat", { clear = true }),
     pattern = "*.tf",
     callback = function()
         -- Apply all auto-fixable diagnostics
