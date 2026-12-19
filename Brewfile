@@ -5,6 +5,8 @@ tap "homebrew/services"
 brew "bash"
 # Informative, fancy bash prompt for Git users
 brew "bash-git-prompt"
+# Lightweight DNS forwarder and DHCP server
+brew "dnsmasq"
 # Fast and simple Node.js version manager
 brew "fnm"
 # Command-line fuzzy finder written in Go
