@@ -1,6 +1,8 @@
 local opt = vim.opt
 
 opt.dir = "/tmp//"
+-- run local vim config files in trusted directories
+opt.exrc = true
 opt.hidden = true
 opt.ignorecase = true
 opt.mouse = ""

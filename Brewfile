@@ -5,6 +5,8 @@ tap "homebrew/services"
 brew "bash"
 # Informative, fancy bash prompt for Git users
 brew "bash-git-prompt"
+# Language server for beancount files
+brew "beancount-language-server"
 # Lightweight DNS forwarder and DHCP server
 brew "dnsmasq"
 # Fast and simple Node.js version manager

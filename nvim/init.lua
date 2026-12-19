@@ -2,6 +2,7 @@ require("plugins")
 
 require("auto-commands")
 require("colors")
+require("file-mappings")
 require("folding")
 require("keymaps")
 require("lsp")
