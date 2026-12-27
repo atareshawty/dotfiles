@@ -39,6 +39,8 @@ brew "zola"
 cask "1password"
 # Application launcher and productivity software
 cask "alfred"
+# Terminal-based AI coding assistant
+cask "claude-code"
 # Web browser
 cask "firefox"
 # Knowledge base that works on top of a local folder of plain text Markdown files

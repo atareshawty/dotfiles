@@ -27,6 +27,10 @@ mkdir -p ~/.config
 ./script/symlinks.sh
 echo "Done creating symlinks"
 
+echo "Setting up claude code config..."
+./script/claude.sh
+echo "Done setting up claude code config"
+
 echo "Installing programming languages..."
 ./script/languages/javascript.sh
 ./script/languages/python.sh
