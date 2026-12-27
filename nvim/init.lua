@@ -8,6 +8,7 @@ require("keymaps")
 require("lsp")
 require("options")
 
+require("plugins.aerial")
 require("plugins.fzf")
 require("plugins.neoterm")
 require("plugins.nerdtree")
