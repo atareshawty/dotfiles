@@ -9,6 +9,7 @@ require("lsp")
 require("options")
 
 require("plugins.aerial")
+require("plugins.blink")
 require("plugins.fzf")
 require("plugins.neoterm")
 require("plugins.nerdtree")

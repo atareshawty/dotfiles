@@ -14,6 +14,8 @@ fn['plug#']('junegunn/fzf.vim')
 fn['plug#']('kassio/neoterm')
 fn['plug#']('navarasu/onedark.nvim')
 fn['plug#']('neovim/nvim-lspconfig', { tag = 'v2.5.0' })
+-- Completion menu: LSP, file paths, buffer words. The v1 tag gets a prebuilt fuzzy matcher
+fn['plug#']('saghen/blink.cmp', { tag = 'v1.*' })
 fn['plug#']('nvim-treesitter/nvim-treesitter', { ['do'] = ':TSUpdate' })
 fn['plug#']('scrooloose/nerdtree')
 fn['plug#']('sonph/onehalf', { rtp = 'vim' })
