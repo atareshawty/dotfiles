@@ -8,6 +8,7 @@ fi
 
 # Atleast uv puts executables here
 export PATH="$PATH:$HOME/.local/bin"
+export PATH="$PATH:/Applications/Ghostty.app/Contents/MacOS"
 
 if [ -f "$HOME/.bashrc" ]; then
 	. "$HOME/.bashrc"
