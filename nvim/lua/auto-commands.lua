@@ -2,11 +2,6 @@ local augroup = vim.api.nvim_create_augroup
 local autocmd = vim.api.nvim_create_autocmd
 
 autocmd({ "BufNewFile", "BufRead" }, {
-  pattern = { "*.md", "*.markdown" },
-  command = "setlocal filetype=ghmarkdown",
-})
-
-autocmd({ "BufNewFile", "BufRead" }, {
   pattern = "*.txt",
   command = "setlocal spell spelllang=en_us",
 })
