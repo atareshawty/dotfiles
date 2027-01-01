@@ -8,7 +8,6 @@ fi
 
 # Atleast uv puts executables here
 export PATH="$PATH:$HOME/.local/bin"
-export PATH="$PATH:$HOME/src/useful-snippets"
 
 if [ -f "$HOME/.bashrc" ]; then
 	. "$HOME/.bashrc"
