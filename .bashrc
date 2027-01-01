@@ -23,6 +23,7 @@ fi
 
 # Aliases
 alias be="bundle exec"
+alias clean-pycache="find . -type d -name __pycache__ -prune -exec rm -rf {} +"
 alias flush-branches="git branch --merged main | grep -v 'main' | xargs git branch -d && git remote prune origin"
 alias la="ls -al"
 alias ls="ls -GFh"
