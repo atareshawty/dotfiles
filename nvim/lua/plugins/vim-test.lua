@@ -6,6 +6,7 @@ local opts = { silent = true }
 
 -- Run tests in the neoterm split.
 vim.g["test#strategy"] = "neoterm"
+vim.g["test#python#pytest#options"] = "-q"
 
 -- Project root: the nearest folder above the current file that has a project file.
 -- vim-test looks for runner config (pyproject.toml, uv.lock, package.json) only in
